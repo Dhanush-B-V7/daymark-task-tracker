@@ -13,6 +13,7 @@ Open `index.html` in a modern browser. No install, API key, or build step is nee
 - Browse All tasks, Today, Upcoming, and Completed views
 - Search by task title and filter by category
 - View today's progress and open/completed counts
+- Press `N` to open the task form or `/` to focus search outside text fields
 - Responsive desktop and mobile layout
 
 ## Google AI Studio submission
@@ -35,3 +36,7 @@ git push -u origin main
 ## Screenshots
 
 Desktop and mobile captures of the working app are in [`screenshots/daymark-desktop.png`](screenshots/daymark-desktop.png) and [`screenshots/daymark-mobile.png`](screenshots/daymark-mobile.png).
+
+## Git workflow demonstration
+
+The `feature/keyboard-shortcuts` branch adds the `N` and `/` keyboard shortcuts. It was committed as `Update project`, pushed to GitHub, pulled, and fast-forward merged into `main`.
